@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+data/
+*.pt
+!models/yolov11_sar_best.pt
+vector_store/
+notebooks/runs/**/train_batch*.jpg
+notebooks/runs/**/val_batch*.jpg
+notebooks/runs/**/events.out.tfevents.*
+.DS_Store
